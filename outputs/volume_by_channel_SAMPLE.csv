@@ -1,0 +1,6 @@
+channel,tickets,open_tickets,frt_sla_pct,median_frt_hours,median_resolution_hours,csat_mean,csat_responses,share_pct
+Phone,5603,143,99.91,0.17,35.0,4.26,2473,37.86
+WhatsApp,4339,131,97.03,0.68,35.8,4.24,1871,29.32
+Email,1887,48,47.48,7.65,35.8,4.27,833,12.75
+Walk-in,1627,38,99.45,0.33,33.7,4.25,731,10.99
+Web Form,1344,30,61.24,5.49,36.3,4.26,609,9.08

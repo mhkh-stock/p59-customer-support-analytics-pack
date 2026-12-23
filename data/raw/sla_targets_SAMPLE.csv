@@ -1,0 +1,5 @@
+priority,frt_target_hours,resolution_target_hours
+Critical,0.5,8
+High,2.0,24
+Medium,8.0,72
+Low,24.0,168

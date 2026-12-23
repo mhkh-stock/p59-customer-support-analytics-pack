@@ -1,0 +1,9 @@
+category,responses,csat_mean,csat_5_pct,csat_1_2_pct
+Spare Parts,482,4.075,26.14,1.24
+Repair & Service Visit,1784,4.096,30.77,1.79
+Warranty Claim,930,4.162,33.12,0.75
+Installation,859,4.26,39.0,0.58
+Delivery & Returns,498,4.337,43.57,0.2
+Complaint & Escalation,473,4.34,45.45,1.06
+Billing & Payment,793,4.419,50.19,0.38
+Product Enquiry,698,4.589,62.32,0.14

@@ -1,0 +1,5 @@
+priority,tickets,frt_target_hours,frt_sla_pct,median_frt_hours,p90_frt_hours,resolution_target_hours,resolved_tickets,resolution_sla_pct,median_resolution_hours,p90_resolution_hours,reopen_rate_pct
+Critical,757,0.5,70.81,0.2,3.0,8,739,47.63,8.4,26.5,12.72
+High,3623,2.0,77.45,0.4,6.97,24,3527,56.82,20.7,67.4,10.58
+Medium,6411,8.0,92.68,0.4,6.37,72,6239,67.96,44.6,159.1,8.27
+Low,4009,24.0,96.31,0.73,12.34,168,3905,84.94,57.4,210.6,7.43

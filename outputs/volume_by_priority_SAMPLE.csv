@@ -1,0 +1,5 @@
+priority,tickets,open_tickets,frt_sla_pct,median_frt_hours,median_resolution_hours,csat_mean,csat_responses,share_pct
+Medium,6411,172,92.68,0.4,44.6,4.21,2849,43.32
+Low,4009,104,96.31,0.73,57.4,4.19,1740,27.09
+High,3623,96,77.45,0.4,20.7,4.35,1588,24.48
+Critical,757,18,70.81,0.2,8.4,4.53,340,5.11

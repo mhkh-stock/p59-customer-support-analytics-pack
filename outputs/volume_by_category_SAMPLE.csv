@@ -1,0 +1,9 @@
+category,tickets,open_tickets,frt_sla_pct,median_frt_hours,median_resolution_hours,csat_mean,csat_responses,share_pct
+Repair & Service Visit,4037,192,85.36,0.42,58.0,4.1,1784,27.28
+Warranty Claim,2209,44,88.91,0.48,58.8,4.16,930,14.93
+Installation,1897,34,90.09,0.47,38.1,4.26,859,12.82
+Billing & Payment,1797,27,91.21,0.47,18.1,4.42,793,12.14
+Product Enquiry,1607,22,92.66,0.58,8.3,4.59,698,10.86
+Delivery & Returns,1139,24,90.87,0.52,30.3,4.34,498,7.7
+Spare Parts,1077,30,90.99,0.43,67.7,4.07,482,7.28
+Complaint & Escalation,1037,17,85.15,0.42,27.8,4.34,473,7.01

@@ -1,0 +1,21 @@
+rule,passed
+ticket_id unique,True
+ticket_id non-null,True
+created_at within Jul2025-Jun2026,True
+first_response_at >= created_at,True
+resolved_at >= first_response_at where present,True
+open statuses have no resolved_at,True
+resolved/closed have resolved_at,True
+status in known set,True
+priority in SLA targets,True
+agent_id in agents table,True
+channel in known set,True
+csat in 1..5 where present,True
+csat only on resolved/closed,True
+"reopened in {0,1}",True
+reopened only on resolved/closed,True
+customer_id non-null,True
+category non-null,True
+SLA targets positive,True
+resolution target > FRT target per priority,True
+agent tenure positive,True

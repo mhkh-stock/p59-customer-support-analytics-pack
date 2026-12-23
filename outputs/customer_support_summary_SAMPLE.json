@@ -1,0 +1,64 @@
+{
+  "sample": true,
+  "business": "Bahawalpur CoolPoint Appliances (fictional, SAMPLE)",
+  "period": "2025-07-01 to 2026-06-30",
+  "snapshot": "2026-06-30 23:59",
+  "tickets": 14800,
+  "customers": 6089,
+  "agents": 14,
+  "resolved_or_closed": 14410,
+  "open_backlog": 390,
+  "open_backlog_pct": 2.64,
+  "backlog_aged_15d_plus": 196,
+  "backlog_median_age_days": 15.3,
+  "frt_sla_pct": 88.82,
+  "resolution_sla_pct": 68.79,
+  "median_frt_hours": 0.47,
+  "median_resolution_hours": 35.3,
+  "p90_resolution_hours": 150.6,
+  "csat_mean": 4.254,
+  "csat_responses": 6517,
+  "csat_response_rate_pct": 45.23,
+  "reopen_rate_pct": 8.83,
+  "reopened_tickets": 1273,
+  "repeat_contact_30d_pct": 19.11,
+  "repeat_contact_30d_tickets": 2828,
+  "worst_sla_category": "Repair & Service Visit",
+  "worst_sla_category_resolution_sla_pct": 37.84,
+  "csat_fastest_wait_bucket": "<=4h",
+  "csat_fastest_wait_mean": 4.83,
+  "csat_slowest_wait_bucket": ">7d",
+  "csat_slowest_wait_mean": 3.677,
+  "regression": {
+    "n": 6517,
+    "intercept": 5.204,
+    "coef_log10_resolution_hours": -0.519,
+    "coef_reopened": -0.791,
+    "coef_junior_agent": -0.289,
+    "r_squared": 0.326,
+    "corr_resolution_hours_csat": -0.42
+  },
+  "sla_by_priority": {
+    "Critical": {
+      "frt_sla_pct": 70.81,
+      "resolution_sla_pct": 47.63
+    },
+    "High": {
+      "frt_sla_pct": 77.45,
+      "resolution_sla_pct": 56.82
+    },
+    "Medium": {
+      "frt_sla_pct": 92.68,
+      "resolution_sla_pct": 67.96
+    },
+    "Low": {
+      "frt_sla_pct": 96.31,
+      "resolution_sla_pct": 84.94
+    }
+  },
+  "peak_week": "2026-06-22",
+  "peak_week_tickets": 454,
+  "quiet_week": "2026-01-05",
+  "quiet_week_tickets": 177,
+  "verification_checks": 292
+}
